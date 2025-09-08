@@ -1,0 +1,3 @@
+prod/supabase/volumes/db/data
+prod/supabase/volumes/storage
+.env
